@@ -1,0 +1,202 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    h4 {
+        font-style: italic;
+    }
+
+    a {
+        color: var(--font-texte);
+
+        &:hover {
+            opacity: 60%;
+        }
+    }
+}
+
+header {
+    background-color: var(--backcolor-1);
+    color: var(--color-h1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 5vh;
+    box-shadow: rgba(0, 0, 0, 0.45) 0px 25px 20px -20px;
+
+    div {
+        border: solid 6px var(--backcolor-2);
+        border-radius: 50%;
+        background-color: var(--backcolor-2);
+    }
+
+    nav {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        width: 100%;
+        padding: 15px;
+
+        h1 {
+            font-size: 5em;
+            font-family: var(--font-title);
+            font-weight: 700;
+            border: solid 2px var(--color-h1);
+            padding: 6px;
+            border-radius: 5px;
+        }
+
+        ul {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            gap: 5%;
+            width: 30%;
+            font-size: 1.5em;
+            margin-right: 2%;
+        }
+    }
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 30px;
+
+    section.text {
+
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        padding: 4em;
+
+        h2 {
+            color: var(--color-h2);
+            font-family: var(--font-title);
+            font-size: 3em;
+            font-weight: 700;
+            padding: 1em;
+            text-align: center;
+        }
+
+        p {
+            box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+            font-size: 1.2em;
+            color: var(--font-texte);
+            line-height: 2em;
+            width: 70vw;
+            text-align: justify;
+            background-color: var(--backcolor-3);
+            padding: 5%;
+
+            span {
+                font-weight: 800;
+                color: var(--color-h2);
+            }
+
+            img {
+                margin: 30px
+            }
+        }
+    }
+
+    section.grid {
+        background-color: var(--backcolor-2);
+        display: grid;
+        width: 80vw;
+        height: auto;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(4, 1fr);
+        gap: 5%;
+
+        h2 {
+            grid-column: 1 / -1;
+            text-align: center;
+            color: var(--color-h2);
+            font-size: 3em;
+            font-weight: 700;
+            margin: 1.5em;
+
+        }
+
+        article {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            border: solid 7px var(--backcolor-1);
+            border-radius: 4px;
+            padding: 5%;
+            text-align: center;
+            color: var(--color-h2);
+            font-size: 1.5em;
+            box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+
+            h4,
+            p {
+                display: none;
+            }
+
+            &:hover {
+                grid-row: span 2;
+                display: flex;
+                flex-direction: column;
+                background-color: var(--backcolor-1);
+                border: none;
+                box-shadow: rgba(0, 0, 0, 0.4) 0px 30px 90px;
+
+                h3 {
+                    font-size: 1.2em;
+                }
+
+                img {
+                    max-height: 181px;
+                    width: auto;
+                    box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+                }
+
+                p,
+                h3,
+                h4 {
+                    display: inline-block;
+                    color: var(--color-h1);
+                }
+            }
+        }
+    }
+}
+
+footer {
+    margin-top: 50px;
+    height: 20vh;
+    background-color: var(--backcolor-1);
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+
+    display: flex;
+    justify-content: center;
+
+    div {
+
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        width: 50%;
+
+        img {
+            color: var(--backcolor-2);
+            background-color: var(--backcolor-2);
+            width: 3em;
+            padding: 4px;
+            border-radius: 50%;
+        }
+    }
+}
+
+#titre,
+#part2,
+#part3,
+#part4 {
+    display: none;
+}

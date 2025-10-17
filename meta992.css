@@ -1,0 +1,71 @@
+body {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)), url(images/illu.jpg);
+
+    background-position: center;
+    background-size: cover;
+
+}
+
+header {
+    align-items: center;
+
+    nav {
+        justify-content: center;
+
+        ul {
+            display: none;
+        }
+    }
+}
+
+
+#titre h1,
+h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--font-title);
+    font-size: 3em;
+    font-weight: 800;
+    color: var(--color-h2);
+    margin: 5%;
+    background-color: var(--backcolor-2);
+    height: 2em;
+    width: 90%;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+
+
+}
+
+.text article {
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+
+    P {
+        border-radius: 2%;
+    }
+}
+
+section {
+    text-justify: auto;
+
+}
+
+#part1,
+#part2,
+#part3 {
+    display: none;
+}
+
+#titre {
+    display: inherit;
+    margin: 0;
+}
+
+.text {
+    margin: 0;
+}
+
+article {
+    font-size: 0.8em;
+}

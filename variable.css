@@ -1,0 +1,45 @@
+:root {
+    --color-h1: #e8ceb0;
+    --color-h2: #653e50;
+    --backcolor-1: #aa748e;
+    --backcolor-2: #e8ceb0;
+    --backcolor-3: #E9CDAF;
+    --font-title: "Roboto";
+    --font-texte: "Merriweather Sans";
+}
+
+.key {
+    background-color: var(--backcolor-1);
+    border-radius: 3px;
+    color: var(--backcolor-2);
+    padding: 2px;
+}
+
+h1.Working {
+
+    font-size: 3em;
+    font-family: var(--font-title);
+    color: var(--color-h2);
+    text-align: center;
+    margin: 5%;
+    font-weight: 700;
+}
+
+img.Working {
+    opacity: 60%;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+body {
+
+    margin: 0;
+    background-color: var(--backcolor-2);
+    font-family: var(--font-texte);
+
+}
+
+
+/*
+section.text {
+    margin: 0;
+}
